@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Это работает">
+  <title>Это работает</title><style>.m{color:#7F42E1}@media(prefers-color-scheme:dark){.m{color:#A47BFF}}</style><g class="m">
+  <mask id="cut-f" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <rect width="512" height="512" fill="#fff"/>
+    <path d="M11.96 -160L-46 9.6L-2.76 9.6L-11.96 160L46 -9.6L2.76 -9.6Z" fill="#000" transform="translate(256 256) scale(1) translate(-256 -256) translate(266 262) rotate(45)"/>
+  </mask>
+  <path d="M156 56A200 200 0 0 1 156 456Z" fill="currentColor" mask="url(#cut-f)" transform="translate(256 256) scale(1) translate(-256 -256)"/></g>
+</svg>
